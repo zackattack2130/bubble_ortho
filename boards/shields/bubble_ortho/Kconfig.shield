@@ -1,0 +1,5 @@
+config SHIELD_BUBBLE_ORTHO_LEFT
+    def_bool $(shields_list_contains,bubble_ortho_left)
+
+config SHIELD_BUBBLE_ORTHO_RIGHT
+    def_bool $(shields_list_contains,bubble_ortho_right)

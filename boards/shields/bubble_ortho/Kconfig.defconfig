@@ -1,0 +1,17 @@
+if SHIELD_BUBBLE_ORTHO_LEFT
+
+# Name must be less than 16 characters long!
+config ZMK_KEYBOARD_NAME
+    default "bubble_Ortho"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_BUBBLE_ORTHO_LEFT || SHIELD_BUBBLE_ORTHO_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif
